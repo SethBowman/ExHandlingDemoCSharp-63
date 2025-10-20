@@ -1,0 +1,14 @@
+C:\Users\sethb\OneDrive\Desktop\repos\ExHandlingDemoCSharp-63\ExHandlingDemoCSharp-63\bin\Debug\net8.0\ExHandlingDemoCSharp-63.exe
+C:\Users\sethb\OneDrive\Desktop\repos\ExHandlingDemoCSharp-63\ExHandlingDemoCSharp-63\bin\Debug\net8.0\ExHandlingDemoCSharp-63.deps.json
+C:\Users\sethb\OneDrive\Desktop\repos\ExHandlingDemoCSharp-63\ExHandlingDemoCSharp-63\bin\Debug\net8.0\ExHandlingDemoCSharp-63.runtimeconfig.json
+C:\Users\sethb\OneDrive\Desktop\repos\ExHandlingDemoCSharp-63\ExHandlingDemoCSharp-63\bin\Debug\net8.0\ExHandlingDemoCSharp-63.dll
+C:\Users\sethb\OneDrive\Desktop\repos\ExHandlingDemoCSharp-63\ExHandlingDemoCSharp-63\bin\Debug\net8.0\ExHandlingDemoCSharp-63.pdb
+C:\Users\sethb\OneDrive\Desktop\repos\ExHandlingDemoCSharp-63\ExHandlingDemoCSharp-63\obj\Debug\net8.0\ExHandlingDemoCSharp-63.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sethb\OneDrive\Desktop\repos\ExHandlingDemoCSharp-63\ExHandlingDemoCSharp-63\obj\Debug\net8.0\ExHandlingDemoCSharp-63.AssemblyInfoInputs.cache
+C:\Users\sethb\OneDrive\Desktop\repos\ExHandlingDemoCSharp-63\ExHandlingDemoCSharp-63\obj\Debug\net8.0\ExHandlingDemoCSharp-63.AssemblyInfo.cs
+C:\Users\sethb\OneDrive\Desktop\repos\ExHandlingDemoCSharp-63\ExHandlingDemoCSharp-63\obj\Debug\net8.0\ExHandlingDemoCSharp-63.csproj.CoreCompileInputs.cache
+C:\Users\sethb\OneDrive\Desktop\repos\ExHandlingDemoCSharp-63\ExHandlingDemoCSharp-63\obj\Debug\net8.0\ExHandlingDemoCSharp-63.dll
+C:\Users\sethb\OneDrive\Desktop\repos\ExHandlingDemoCSharp-63\ExHandlingDemoCSharp-63\obj\Debug\net8.0\refint\ExHandlingDemoCSharp-63.dll
+C:\Users\sethb\OneDrive\Desktop\repos\ExHandlingDemoCSharp-63\ExHandlingDemoCSharp-63\obj\Debug\net8.0\ExHandlingDemoCSharp-63.pdb
+C:\Users\sethb\OneDrive\Desktop\repos\ExHandlingDemoCSharp-63\ExHandlingDemoCSharp-63\obj\Debug\net8.0\ExHandlingDemoCSharp-63.genruntimeconfig.cache
+C:\Users\sethb\OneDrive\Desktop\repos\ExHandlingDemoCSharp-63\ExHandlingDemoCSharp-63\obj\Debug\net8.0\ref\ExHandlingDemoCSharp-63.dll
